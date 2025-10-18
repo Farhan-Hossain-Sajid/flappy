@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Flappy Bird — Blue & Orange</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="480" height="640" aria-label="Flappy Bird game canvas" role="img"></canvas>
+  </div>
+  <div class="hud" id="hud" aria-live="polite">
+    <span>Score: <span class="badge" id="score">0</span></span>
+    <span>|</span>
+    <span>Best: <span class="badge" id="best">0</span></span>
+  </div>
+  <div class="hint" id="hint">Press <b>Space</b> / <b>↑</b> or <b>Tap</b> to flap • <a class="link" href="#" id="restartLink" title="Restart">Restart</a></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
